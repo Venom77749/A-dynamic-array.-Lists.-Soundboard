@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Вывод изменяемого динамического массива/Вывод изменяемого динамического массива.vcxproj" Id="4f03be26-d7af-4fe8-826c-b5b64ca32737" />
+</Solution>
